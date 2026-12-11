@@ -24,6 +24,30 @@
           "value": "确定第一类交错开链中链长比粒子数三倍少一时的首格点热力学占据概率。命题要求证明固定耦合下的收敛以及弱、强耦合的显式分段公式，并保持临界点处的一致性。"
         }
       },
+      "review": {
+        "boundary_cases": "The two expressions agree at coupling one. The first site is occupied at zero coupling, and a diagonal change of basis signs handles negative couplings.",
+        "correspondence": {
+          "conclusion": "At each fixed coupling, the first-site occupation probability converges along all positive particle counts to the appropriate formula, with value one at zero coupling.",
+          "correspondence": "The target assigns the same staggered weights after shifting to zero-based site indices. The charge matrix and its transpose express the two kernel conditions for the positive Hamiltonian.",
+          "definitions": "Sections Two and Three give the open occupation basis, the two charges, the Hamiltonian and the normalized site probability. The target uses the entries of the same charge and the squared norms of occupation amplitudes.",
+          "hypotheses": "The finite chain has one fewer site than three times its positive particle count, forbids neighbouring particles and uses the first staggering. The vector is a nonzero ground state in the specified sector.",
+          "reviewer": "site-review-hlONqs52Hio8KOKFZaejAMhpKl84sXcxgyiytJJ201k",
+          "scope": "The two coupling regimes constitute the explicit page-fifteen conjecture. The longer first-staggering chain on page ten and the short second-staggering chain on page eighteen specify distinct sequences.",
+          "source_statement": "Section Four, subsection One, part Three, page fifteen of the second arXiv version explicitly conjectures the first-site thermodynamic density for the short open chain with the first staggering."
+        },
+        "dependencies": "The correspondence uses the paper’s definitions, finite-size ground-state facts and diagonal coupling-sign transformation. The target imports Mathlib.",
+        "domains": "Sizes are all positive particle counts and the coupling is fixed and real. State coefficients are complex, and the occupation probability and its limit are real.",
+        "evidence": {
+          "audit_sha256": "c23c88c0dbafe123329cec38abe9673cd889c5463fe28612985549ef35c40f65",
+          "owner_pull_request": 1,
+          "proposal_sha256": "9f22bba0dea2bc6b50dd4387151e8e50687c7c442b55070544a40f083ef435df"
+        },
+        "nonvacuity": "The existence conjunct and the nonzero coefficient in the ground-state predicate ensure actual ground-state families and positive norm denominators.",
+        "preparer": "site-publication-b89a8e18339475d377125ba8ab64b8aa0e256ee2",
+        "reviewer": "site-review-hlONqs52Hio8KOKFZaejAMhpKl84sXcxgyiytJJ201k",
+        "source_sha256": "30f79ea9f10738f220baf3f65394feddda1eb213fa7b62c7ac412aeb3b3566c9",
+        "target_digest": "a1a0dc880ed22c274d399cbccac98370cc832696301f2ca462e592c0edd0079a"
+      },
       "source": {
         "authors": [
           "Matteo Beccaria",
@@ -35,7 +59,7 @@
         "revision": "b89a8e18339475d377125ba8ab64b8aa0e256ee2",
         "sha256": "30f79ea9f10738f220baf3f65394feddda1eb213fa7b62c7ac412aeb3b3566c9"
       },
-      "state": "preparing",
+      "state": "ready",
       "target_digest": "a1a0dc880ed22c274d399cbccac98370cc832696301f2ca462e592c0edd0079a"
     }
   }

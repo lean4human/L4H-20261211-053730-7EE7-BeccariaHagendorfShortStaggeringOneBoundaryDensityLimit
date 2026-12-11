@@ -1,0 +1,85 @@
+{
+  "clauses": [
+    {
+      "boundary_cases": "For one particle there are two sites. There is no adjacency test across the open boundary.",
+      "clause": "open-chain-and-particle-sector",
+      "conclusion": "The ground-state support condition restricts the vector to these admissible words with the prescribed particle count.",
+      "definitions": "Configurations are Boolean occupation words. The adjacency test selects exactly consecutive physical sites, and the particle count counts the occupied sites.",
+      "dependencies": "The target uses finite Boolean words and finite cardinalities. A separate clause handles existence of a ground state.",
+      "hypotheses": "Section Two fixes the hard-core open chain, and Section Four specializes its length to three times the particle count minus one.",
+      "nonvacuity": "The word occupying the first site of each successive block is admissible and has the specified particle count even at the smallest size.",
+      "quantifiers": "The index runs through every positive particle count because the natural index in the target begins at zero and is increased by one.",
+      "scope_and_credit": "The geometric and particle-sector conventions come from Beccaria and Hagendorf in Sections Two and Four.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "The missing last member of the final block supplies no term. Both virtual boundary projectors are the identity.",
+      "clause": "dressed-charge-and-staggering",
+      "conclusion": "Reducing the zero-based site index modulo three assigns unit weight to the second physical site in each block and the real coupling everywhere else.",
+      "definitions": "The row is the output and the column is the input. A single deletion contributes with sign given by the number of particles strictly to its left.",
+      "dependencies": "The entries follow from the occupation-basis action and the real weights in Equation One of Section Two, subsection One.",
+      "hypotheses": "Only admissible input and output words contribute. An occupied site in an admissible word already has empty neighbours, so both adjacent projectors act as the identity.",
+      "nonvacuity": "Deleting a particle from an admissible input leaves an admissible output. At the first site the preceding particle count is zero.",
+      "quantifiers": "The matrix entry is defined for each real coupling and pair of words in every finite chain, with the sum over physical sites.",
+      "scope_and_credit": "This is the supercharge for the authors’ first staggering on the shortened open chain of Section Four, subsection One.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero coupling the authors give the unique ground-state line for this shortened chain, including the two-site case.",
+      "clause": "zero-energy-ground-state",
+      "conclusion": "The Hamiltonian expectation is the sum of the squared norms of the two charge actions. Its kernel equals the intersection of the two charge kernels.",
+      "definitions": "A nonzero amplitude witnesses a nonzero vector. The support is in the admissible particle sector, and the two matrix actions are the charge and its adjoint.",
+      "dependencies": "The kernel description uses the orthonormal occupation basis. Finite-chain existence is an explicit conjunct of the target.",
+      "hypotheses": "All charge entries are real, so reversing the matrix indices gives the conjugate transpose on the complex occupation space.",
+      "nonvacuity": "The paper states existence and uniqueness up to scale for nonzero couplings. At zero the explicit occupation word supplies a ground state.",
+      "quantifiers": "The predicate applies to a complex vector at a fixed size and real coupling. The target quantifies over all such ground-state representatives.",
+      "scope_and_credit": "Section Two cites Huijse and Schoutens for the cohomological argument. Section Four gives the ground state at zero coupling.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "Index zero is the first site and exists at every size. Inadmissible words have zero amplitude.",
+      "clause": "normalized-first-site-density",
+      "conclusion": "The ratio gives the normalized probability of occupation at the first physical site. A nonzero rescaling cancels from the quotient.",
+      "definitions": "The first-site number operator is a diagonal projection. Its expectation sums squared amplitude norms over words with the first site occupied.",
+      "dependencies": "The formula on paper page nine follows from the occupation projector and the orthonormal basis. The target uses complex squared norms.",
+      "hypotheses": "The numerator and denominator use the same state in the same occupation basis. Only amplitudes in the admissible particle sector can contribute.",
+      "nonvacuity": "At least one amplitude has positive squared norm, which makes the denominator positive wherever the density is used in the target.",
+      "quantifiers": "Each density evaluation uses one nonzero ground-state vector at the current finite size and the fixed coupling.",
+      "scope_and_credit": "The authors define the general site probability on page nine and apply it to the first site of the shortened chain on page fifteen.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At coupling one the weak numerator is ten and the denominator thirty-two. The strong numerator is five and the denominator sixteen.",
+      "clause": "two-positive-coupling-branches",
+      "conclusion": "The weak numerator subtracts its three-halves power and has denominator thirty-two times the squared coupling. The strong numerator adds its radical contribution and has denominator sixteen times the squared coupling.",
+      "definitions": "Each three-halves power is its nonnegative base multiplied by the real square root of that base.",
+      "dependencies": "The branches use real arithmetic and square roots on nonnegative arguments. The source fits their coefficients to stabilized series and explicitly conjectures the actual limit.",
+      "hypotheses": "The weak expression applies through coupling one. In the strong regime the radical has nonnegative base. Both branch denominators are positive in their domains.",
+      "nonvacuity": "The cases cover every positive coupling. They have the same value where the printed cases overlap.",
+      "quantifiers": "Both expressions concern a fixed positive coupling and the limit as the size grows. The critical coupling is included.",
+      "scope_and_credit": "Both branches are Beccaria and Hagendorf’s page-fifteen conjecture. The longer first-staggering chain has a separate limit conjecture on page ten.",
+      "verdict": "matches"
+    },
+    {
+      "boundary_cases": "At zero the explicit ground state occupies the first site at every finite size. A diagonal unitary handles reversal of the coupling sign and preserves occupation probabilities.",
+      "clause": "real-couplings-and-convergence",
+      "conclusion": "The densities must converge along all sizes to the explicit value. The first conjunct supplies ground states for the convergence clause.",
+      "definitions": "The target uses the absolute value of the coupling for the formulas. Its size parameter enumerates all positive particle counts after adding one.",
+      "dependencies": "Counting occupations on the unit-weight sublattice defines the diagonal unitary. Conjugation reverses the sign of that part of the charge and sends the whole charge to the negative charge at opposite coupling. Conjugation preserves the sign of the Hamiltonian.",
+      "hypotheses": "The family hypothesis imposes the nonzero, particle-sector and two charge-kernel conditions at each size.",
+      "nonvacuity": "The finite-size existence conjunct prevents vacuity. The cohomological result and the explicit zero-coupling ground state give the witnesses.",
+      "quantifiers": "For each fixed real coupling the target asserts existence at every finite size and quantifies over every family of ground-state representatives.",
+      "scope_and_credit": "Page fifteen supplies the original conjecture. The same paper provides the zero state and the diagonal basis transformation that extend the positive-coupling statement to real couplings.",
+      "verdict": "matches"
+    }
+  ],
+  "disposition": "supported",
+  "omitted_source_clauses": [],
+  "proposal_digest": "9f22bba0dea2bc6b50dd4387151e8e50687c7c442b55070544a40f083ef435df",
+  "repository": "lean4human/L4H-20261211-053730-7EE7-BeccariaHagendorfShortStaggeringOneBoundaryDensityLimit",
+  "reviewer_operation": "site-review-hlONqs52Hio8KOKFZaejAMhpKl84sXcxgyiytJJ201k",
+  "schema": "mathesis.paper-target-audit.v1",
+  "source_completeness_argument": "The page-fifteen paragraph explicitly proposes both limits for the first site of the shortened first-staggering chain. The audited clauses cover its geometry, charge, particle sector, existence of ground states, normalized density, both formulas and convergence for every fixed real coupling. Finite-chain results and the diagonal symmetry account for zero and negative coupling. Other density conjectures have separate coordinates in the paper.",
+  "source_digest": "30f79ea9f10738f220baf3f65394feddda1eb213fa7b62c7ac412aeb3b3566c9",
+  "target_id": "proposition"
+}
